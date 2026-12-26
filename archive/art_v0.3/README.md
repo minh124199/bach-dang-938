@@ -1,0 +1,9 @@
+# Bạch Đằng 938 — artwork v0.3 (draft extension)
+
+262 individually exported PNGs, including 28 hero action frames, 103 enemy/boss frames, 7 partial special attack poses, and 124 small atlas-derived drafts. Original sources and concept boards are retained.
+
+Copy `assets/` to the existing Godot project root; preserve `res://assets/art/processed_v03/` paths. `resources/ngo_quyen.tres` contains block, parry, jump and land; use it alongside v0.2 (not a replacement for idle/walk/etc). Enemy resources contain provisional idle/move/attack/hurt/defeat sequences. Frames use 512x512 canvases; approximate foot anchor (256,448), set AnimatedSprite2D centered=false, offset=(-256,-448). Jump poses contain source vertical offsets; avoid double-applying jump height; review in engine.
+
+The source special attack contains touching poses; the incomplete subset is intentionally excluded from SpriteFrames. Enemy frames are enlarged from low-resolution originals; detached effects omitted, some effects remain baked in. Enemy color differs from v0.2 model sheet. Atlas crops under drafts/ have approximate paper removal or intentionally opaque illustrations; may have residual background/neighbor contamination, inconsistent size, and are only placeholders. Tide strips are non-validated and require game logic. Story/key art are low-res crops rather than full-resolution illustrations. UI components contain no language labels, but need slicing, layout and font/localization implementation. No new fonts included.
+
+No Godot runtime validation or historical verification was performed. Missing production work: fully separated special attack, get-up/victory/interaction and combo refinements, high-res coherent enemy and ally cycles, seamless tiles, true animated tide, high-res story/portrait/UI/promo assets, in-engine testing. Do not interpret generated poster labels or mock gameplay panels as actual completion or testing.

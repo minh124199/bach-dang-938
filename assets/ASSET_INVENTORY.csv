@@ -1,8 +1,9 @@
 asset_id,category,description,concept,status,path,format,dimensions,animation_frames,pivot,source,license,review_notes
 ART-001,reference,approved style sheet,shared,NEEDS_APPROVAL,,,,,,,,user reference not recovered
-ART-002,character,playable hero,selected,PLANNED,,,,,,,,choose protagonist and silhouette
-ART-003,environment,modular background layers,selected,PLANNED,,,,,,,,choose level scale
-ART-004,character,enemy or hazard art,selected,PLANNED,,,,,,,,freeze mechanic first
-ART-005,effects,telegraphs and feedback,selected,PLANNED,,,,,,,,readability required
-ART-006,ui,title controls result screens,shared,PLANNED,,,,,,,,text in engine
-ART-007,audio,action and ambience,selected,PLANNED,,,,,,,,license required
+ART-002,character,playable hero,selected,DRAFT,assets/art/processed_v02/characters/ngo_quyen/,PNG,512x512,8 frames,approx (256 448),bach_dang_938_vertical_slice_v0.1,source terms not documented,Prototype art; review before release
+ART-003,environment,modular background layers,selected,DRAFT,assets/art/processed_v02/environment/,PNG,varies,,n/a,bach_dang_938_vertical_slice_v0.1,source terms not documented,Prototype art; review seams and scale
+ART-004,character,enemy or hazard art,selected,DRAFT,assets/art/processed_v02/characters/nam_han/,PNG,varies,,n/a,bach_dang_938_vertical_slice_v0.1,source terms not documented,Prototype art; review before release
+ART-005,effects,telegraphs and feedback,selected,DRAFT,assets/art/processed_v02/effects/,PNG,varies,sequence assets,n/a,bach_dang_938_vertical_slice_v0.1,source terms not documented,Prototype effects
+ART-006,ui,title controls result screens,shared,DRAFT,assets/art/processed_v03/drafts/ui/,PNG,varies,,n/a,bach_dang_938_art_v0.3,source terms not documented,Unintegrated draft UI art; text remains in engine
+ART-007,audio,action cues,selected,DRAFT,assets/audio/,WAV,varies,,n/a,bach_dang_938_vertical_slice_v0.1,source terms not documented,Four prototype cues; tide.wav included
+ART-008,character,additional hero and enemy animation resources,selected,DRAFT,assets/art/processed_v03/,PNG and TRES,512x512,see resources,n/a,bach_dang_938_art_v0.3,source terms not documented,Provisional animation art; consult archive/art_v0.3/README.md

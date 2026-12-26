@@ -1,0 +1,63 @@
+[gd_resource type="SpriteFrames" load_steps=17 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/processed_v03/characters/nam_han/luu_hoang_thao/idle/idle_001.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v03/characters/nam_han/luu_hoang_thao/idle/idle_002.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v03/characters/nam_han/luu_hoang_thao/idle/idle_003.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v03/characters/nam_han/luu_hoang_thao/move/move_001.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v03/characters/nam_han/luu_hoang_thao/move/move_002.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v03/characters/nam_han/luu_hoang_thao/move/move_003.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v03/characters/nam_han/luu_hoang_thao/attack/attack_001.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v03/characters/nam_han/luu_hoang_thao/attack/attack_002.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v03/characters/nam_han/luu_hoang_thao/attack/attack_003.png" id="9"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v03/characters/nam_han/luu_hoang_thao/attack/attack_004.png" id="10"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v03/characters/nam_han/luu_hoang_thao/hurt/hurt_001.png" id="11"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v03/characters/nam_han/luu_hoang_thao/hurt/hurt_002.png" id="12"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v03/characters/nam_han/luu_hoang_thao/hurt/hurt_003.png" id="13"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v03/characters/nam_han/luu_hoang_thao/defeat/defeat_001.png" id="14"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v03/characters/nam_han/luu_hoang_thao/defeat/defeat_002.png" id="15"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v03/characters/nam_han/luu_hoang_thao/defeat/defeat_003.png" id="16"]
+
+[resource]
+animations = [
+{
+"frames": [{"duration": 1.0, "texture": ExtResource("1")},
+{"duration": 1.0, "texture": ExtResource("2")},
+{"duration": 1.0, "texture": ExtResource("3")}],
+"loop": true,
+"name": &"idle",
+"speed": 6.0
+},
+{
+"frames": [{"duration": 1.0, "texture": ExtResource("4")},
+{"duration": 1.0, "texture": ExtResource("5")},
+{"duration": 1.0, "texture": ExtResource("6")}],
+"loop": true,
+"name": &"move",
+"speed": 10.0
+},
+{
+"frames": [{"duration": 1.0, "texture": ExtResource("7")},
+{"duration": 1.0, "texture": ExtResource("8")},
+{"duration": 1.0, "texture": ExtResource("9")},
+{"duration": 1.0, "texture": ExtResource("10")}],
+"loop": false,
+"name": &"attack",
+"speed": 12.0
+},
+{
+"frames": [{"duration": 1.0, "texture": ExtResource("11")},
+{"duration": 1.0, "texture": ExtResource("12")},
+{"duration": 1.0, "texture": ExtResource("13")}],
+"loop": false,
+"name": &"hurt",
+"speed": 10.0
+},
+{
+"frames": [{"duration": 1.0, "texture": ExtResource("14")},
+{"duration": 1.0, "texture": ExtResource("15")},
+{"duration": 1.0, "texture": ExtResource("16")}],
+"loop": false,
+"name": &"defeat",
+"speed": 8.0
+}
+]

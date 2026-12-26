@@ -1,0 +1,352 @@
+[gd_resource type="SpriteFrames" load_steps=59 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/idle/idle_001.png" id="1_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/idle/idle_002.png" id="2_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/idle/idle_003.png" id="3_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/idle/idle_004.png" id="4_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/idle/idle_005.png" id="5_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/idle/idle_006.png" id="6_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/idle/idle_007.png" id="7_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/idle/idle_008.png" id="8_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/walk/walk_001.png" id="9_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/walk/walk_002.png" id="10_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/walk/walk_003.png" id="11_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/walk/walk_004.png" id="12_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/walk/walk_005.png" id="13_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/walk/walk_006.png" id="14_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/walk/walk_007.png" id="15_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/walk/walk_008.png" id="16_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/run/run_001.png" id="17_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/run/run_002.png" id="18_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/run/run_003.png" id="19_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/run/run_004.png" id="20_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/run/run_005.png" id="21_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/run/run_006.png" id="22_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/run/run_007.png" id="23_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/run/run_008.png" id="24_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/light_attack/light_attack_001.png" id="25_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/light_attack/light_attack_002.png" id="26_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/light_attack/light_attack_003.png" id="27_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/light_attack/light_attack_004.png" id="28_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/light_attack/light_attack_005.png" id="29_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/light_attack/light_attack_006.png" id="30_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/light_attack/light_attack_007.png" id="31_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/light_attack/light_attack_008.png" id="32_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/heavy_attack/heavy_attack_001.png" id="33_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/heavy_attack/heavy_attack_002.png" id="34_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/heavy_attack/heavy_attack_003.png" id="35_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/heavy_attack/heavy_attack_004.png" id="36_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/heavy_attack/heavy_attack_005.png" id="37_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/heavy_attack/heavy_attack_006.png" id="38_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/heavy_attack/heavy_attack_007.png" id="39_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/heavy_attack/heavy_attack_008.png" id="40_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/dodge/dodge_001.png" id="41_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/dodge/dodge_002.png" id="42_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/dodge/dodge_003.png" id="43_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/dodge/dodge_004.png" id="44_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/dodge/dodge_005.png" id="45_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/dodge/dodge_006.png" id="46_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/hurt/hurt_001.png" id="47_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/hurt/hurt_002.png" id="48_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/hurt/hurt_003.png" id="49_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/hurt/hurt_004.png" id="50_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/hurt/hurt_005.png" id="51_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/hurt/hurt_006.png" id="52_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/death/death_001.png" id="53_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/death/death_002.png" id="54_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/death/death_003.png" id="55_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/death/death_004.png" id="56_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/death/death_005.png" id="57_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/characters/ngo_quyen/death/death_006.png" id="58_frame"]
+
+[resource]
+animations = [
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("1_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("2_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("3_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("4_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("5_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("6_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("7_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("8_frame")
+}
+],
+"loop": true,
+"name": &"idle",
+"speed": 8.0
+},
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("9_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("10_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("11_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("12_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("13_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("14_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("15_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("16_frame")
+}
+],
+"loop": true,
+"name": &"walk",
+"speed": 10.0
+},
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("17_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("18_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("19_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("20_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("21_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("22_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("23_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("24_frame")
+}
+],
+"loop": true,
+"name": &"run",
+"speed": 12.0
+},
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("25_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("26_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("27_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("28_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("29_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("30_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("31_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("32_frame")
+}
+],
+"loop": false,
+"name": &"light_attack",
+"speed": 12.0
+},
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("33_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("34_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("35_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("36_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("37_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("38_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("39_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("40_frame")
+}
+],
+"loop": false,
+"name": &"heavy_attack",
+"speed": 10.0
+},
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("41_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("42_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("43_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("44_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("45_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("46_frame")
+}
+],
+"loop": false,
+"name": &"dodge",
+"speed": 12.0
+},
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("47_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("48_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("49_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("50_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("51_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("52_frame")
+}
+],
+"loop": false,
+"name": &"hurt",
+"speed": 10.0
+},
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("53_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("54_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("55_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("56_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("57_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("58_frame")
+}
+],
+"loop": false,
+"name": &"death",
+"speed": 9.0
+}
+]

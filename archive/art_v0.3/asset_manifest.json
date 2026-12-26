@@ -1,0 +1,5308 @@
+{
+  "version": "0.3",
+  "assets": [
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/block/block_001.png",
+      "source": "guard_special",
+      "source_box": [
+        223,
+        12,
+        412,
+        240
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.4,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        124,
+        134
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/block/block_002.png",
+      "source": "guard_special",
+      "source_box": [
+        461,
+        23,
+        684,
+        239
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.4,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        100,
+        150
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/block/block_003.png",
+      "source": "guard_special",
+      "source_box": [
+        692,
+        1,
+        869,
+        237
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.4,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        132,
+        119
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/block/block_004.png",
+      "source": "guard_special",
+      "source_box": [
+        907,
+        4,
+        1074,
+        236
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.4,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        139,
+        123
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/block/block_005.png",
+      "source": "guard_special",
+      "source_box": [
+        1111,
+        3,
+        1271,
+        237
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.4,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        144,
+        122
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/block/block_006.png",
+      "source": "guard_special",
+      "source_box": [
+        1302,
+        1,
+        1454,
+        236
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.4,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        150,
+        119
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/block/block_007.png",
+      "source": "guard_special",
+      "source_box": [
+        1499,
+        15,
+        1660,
+        235
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.4,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        143,
+        139
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/block/block_008.png",
+      "source": "guard_special",
+      "source_box": [
+        1699,
+        22,
+        1882,
+        235
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.4,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        128,
+        148
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/parry/parry_001.png",
+      "source": "guard_special",
+      "source_box": [
+        240,
+        270,
+        415,
+        487
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.4,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        134,
+        150
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/parry/parry_002.png",
+      "source": "guard_special",
+      "source_box": [
+        477,
+        276,
+        657,
+        486
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.4,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        130,
+        158
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/parry/parry_003.png",
+      "source": "guard_special",
+      "source_box": [
+        687,
+        277,
+        902,
+        485
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.4,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        106,
+        160
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/parry/parry_004.png",
+      "source": "guard_special",
+      "source_box": [
+        888,
+        264,
+        1124,
+        481
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.4,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        91,
+        141
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/parry/parry_005.png",
+      "source": "guard_special",
+      "source_box": [
+        1125,
+        254,
+        1369,
+        483
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.4,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        85,
+        127
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/parry/parry_006.png",
+      "source": "guard_special",
+      "source_box": [
+        1402,
+        269,
+        1586,
+        486
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.4,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        127,
+        148
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/parry/parry_007.png",
+      "source": "guard_special",
+      "source_box": [
+        1659,
+        267,
+        1844,
+        486
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.4,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        126,
+        146
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ngo_quyen/special_partial/special_partial_001.png",
+      "source": "guard_special",
+      "source_box": [
+        7,
+        531,
+        190,
+        721
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "incomplete_sequence",
+      "scale": 1.42,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        126,
+        185
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ngo_quyen/special_partial/special_partial_002.png",
+      "source": "guard_special",
+      "source_box": [
+        204,
+        529,
+        469,
+        721
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "incomplete_sequence",
+      "scale": 1.42,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        68,
+        182
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ngo_quyen/special_partial/special_partial_003.png",
+      "source": "guard_special",
+      "source_box": [
+        409,
+        501,
+        658,
+        721
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "incomplete_sequence",
+      "scale": 1.42,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        79,
+        143
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ngo_quyen/special_partial/special_partial_004.png",
+      "source": "guard_special",
+      "source_box": [
+        624,
+        492,
+        878,
+        721
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "incomplete_sequence",
+      "scale": 1.42,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        76,
+        130
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ngo_quyen/special_partial/special_partial_005.png",
+      "source": "guard_special",
+      "source_box": [
+        843,
+        494,
+        1174,
+        720
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "incomplete_sequence",
+      "scale": 1.42,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        21,
+        133
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ngo_quyen/special_partial/special_partial_006.png",
+      "source": "guard_special",
+      "source_box": [
+        1084,
+        566,
+        1385,
+        719
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "incomplete_sequence",
+      "scale": 1.42,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        42,
+        235
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ngo_quyen/special_partial/special_partial_007.png",
+      "source": "guard_special",
+      "source_box": [
+        1983,
+        526,
+        2141,
+        719
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "incomplete_sequence",
+      "scale": 1.42,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        144,
+        178
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/jump/jump_001.png",
+      "source": "jump",
+      "source_box": [
+        80,
+        45,
+        318,
+        354
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        125,
+        112
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/jump/jump_002.png",
+      "source": "jump",
+      "source_box": [
+        432,
+        88,
+        649,
+        352
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        137,
+        160
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/jump/jump_003.png",
+      "source": "jump",
+      "source_box": [
+        734,
+        113,
+        1016,
+        351
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        101,
+        187
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/jump/jump_004.png",
+      "source": "jump",
+      "source_box": [
+        1105,
+        43,
+        1366,
+        325
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        112,
+        110
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/jump/jump_005.png",
+      "source": "jump",
+      "source_box": [
+        1464,
+        16,
+        1723,
+        317
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        114,
+        81
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/jump/jump_006.png",
+      "source": "jump",
+      "source_box": [
+        1813,
+        5,
+        2121,
+        242
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        87,
+        68
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/jump/jump_007.png",
+      "source": "jump",
+      "source_box": [
+        4,
+        374,
+        302,
+        660
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        92,
+        78
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/jump/jump_008.png",
+      "source": "jump",
+      "source_box": [
+        358,
+        420,
+        645,
+        712
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        98,
+        129
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/jump/jump_009.png",
+      "source": "jump",
+      "source_box": [
+        703,
+        467,
+        1015,
+        713
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        84,
+        181
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/land/land_001.png",
+      "source": "jump",
+      "source_box": [
+        703,
+        467,
+        1015,
+        713
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        84,
+        181
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/land/land_002.png",
+      "source": "jump",
+      "source_box": [
+        1074,
+        496,
+        1379,
+        713
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        88,
+        213
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/land/land_003.png",
+      "source": "jump",
+      "source_box": [
+        1485,
+        445,
+        1746,
+        713
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        112,
+        156
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/ngo_quyen/land/land_004.png",
+      "source": "jump",
+      "source_box": [
+        1889,
+        392,
+        2134,
+        713
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "processed_draft",
+      "scale": 1.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        121,
+        98
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/swordsman/idle/idle_001.png",
+      "source": "enemy",
+      "source_box": [
+        36,
+        26,
+        91,
+        126
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        167,
+        136
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/swordsman/idle/idle_002.png",
+      "source": "enemy",
+      "source_box": [
+        110,
+        27,
+        163,
+        126
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        170,
+        139
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/swordsman/idle/idle_003.png",
+      "source": "enemy",
+      "source_box": [
+        180,
+        27,
+        234,
+        126
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        168,
+        139
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/swordsman/move/move_001.png",
+      "source": "enemy",
+      "source_box": [
+        275,
+        27,
+        339,
+        126
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        152,
+        139
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/swordsman/move/move_002.png",
+      "source": "enemy",
+      "source_box": [
+        347,
+        27,
+        393,
+        125
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        181,
+        139
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/swordsman/move/move_003.png",
+      "source": "enemy",
+      "source_box": [
+        400,
+        27,
+        459,
+        125
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        160,
+        139
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/swordsman/move/move_004.png",
+      "source": "enemy",
+      "source_box": [
+        464,
+        27,
+        523,
+        125
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        160,
+        139
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/swordsman/attack/attack_001.png",
+      "source": "enemy",
+      "source_box": [
+        564,
+        26,
+        671,
+        126
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        82,
+        136
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/swordsman/attack/attack_002.png",
+      "source": "enemy",
+      "source_box": [
+        648,
+        33,
+        756,
+        126
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        80,
+        159
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/swordsman/attack/attack_003.png",
+      "source": "enemy",
+      "source_box": [
+        738,
+        33,
+        821,
+        126
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        121,
+        159
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/swordsman/attack/attack_004.png",
+      "source": "enemy",
+      "source_box": [
+        838,
+        33,
+        913,
+        126
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        134,
+        159
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/swordsman/attack/attack_005.png",
+      "source": "enemy",
+      "source_box": [
+        923,
+        34,
+        994,
+        124
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        141,
+        162
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/swordsman/hurt/hurt_001.png",
+      "source": "enemy",
+      "source_box": [
+        1033,
+        32,
+        1091,
+        126
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        162,
+        156
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/swordsman/hurt/hurt_002.png",
+      "source": "enemy",
+      "source_box": [
+        1105,
+        35,
+        1162,
+        125
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        163,
+        165
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/swordsman/hurt/hurt_003.png",
+      "source": "enemy",
+      "source_box": [
+        1171,
+        35,
+        1242,
+        124
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        141,
+        165
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/swordsman/defeat/defeat_001.png",
+      "source": "enemy",
+      "source_box": [
+        1252,
+        55,
+        1329,
+        120
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        131,
+        230
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/swordsman/defeat/defeat_002.png",
+      "source": "enemy",
+      "source_box": [
+        1336,
+        77,
+        1423,
+        120
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        115,
+        302
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/swordsman/defeat/defeat_003.png",
+      "source": "enemy",
+      "source_box": [
+        1428,
+        85,
+        1524,
+        119
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        100,
+        328
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/spearman/idle/idle_001.png",
+      "source": "enemy",
+      "source_box": [
+        36,
+        174,
+        119,
+        272
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        121,
+        142
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/spearman/idle/idle_002.png",
+      "source": "enemy",
+      "source_box": [
+        114,
+        175,
+        195,
+        271
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        124,
+        146
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/spearman/idle/idle_003.png",
+      "source": "enemy",
+      "source_box": [
+        190,
+        175,
+        272,
+        272
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        123,
+        146
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/spearman/move/move_001.png",
+      "source": "enemy",
+      "source_box": [
+        278,
+        179,
+        369,
+        272
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        108,
+        159
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/spearman/move/move_002.png",
+      "source": "enemy",
+      "source_box": [
+        364,
+        179,
+        435,
+        272
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        141,
+        159
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/spearman/move/move_003.png",
+      "source": "enemy",
+      "source_box": [
+        428,
+        179,
+        503,
+        271
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        134,
+        159
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/spearman/move/move_004.png",
+      "source": "enemy",
+      "source_box": [
+        491,
+        179,
+        580,
+        271
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        111,
+        159
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/spearman/attack/attack_001.png",
+      "source": "enemy",
+      "source_box": [
+        591,
+        186,
+        701,
+        272
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        77,
+        182
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/spearman/attack/attack_002.png",
+      "source": "enemy",
+      "source_box": [
+        678,
+        188,
+        800,
+        272
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        58,
+        188
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/spearman/attack/attack_003.png",
+      "source": "enemy",
+      "source_box": [
+        776,
+        191,
+        899,
+        272
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        56,
+        198
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/spearman/attack/attack_004.png",
+      "source": "enemy",
+      "source_box": [
+        881,
+        190,
+        1011,
+        272
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        45,
+        194
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/spearman/hurt/hurt_001.png",
+      "source": "enemy",
+      "source_box": [
+        1031,
+        186,
+        1100,
+        271
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        144,
+        182
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/spearman/hurt/hurt_002.png",
+      "source": "enemy",
+      "source_box": [
+        1107,
+        189,
+        1168,
+        271
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        157,
+        191
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/spearman/hurt/hurt_003.png",
+      "source": "enemy",
+      "source_box": [
+        1171,
+        190,
+        1235,
+        271
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        152,
+        194
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/spearman/defeat/defeat_001.png",
+      "source": "enemy",
+      "source_box": [
+        1252,
+        210,
+        1341,
+        271
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        111,
+        260
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/spearman/defeat/defeat_002.png",
+      "source": "enemy",
+      "source_box": [
+        1337,
+        230,
+        1423,
+        271
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        116,
+        324
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/spearman/defeat/defeat_003.png",
+      "source": "enemy",
+      "source_box": [
+        1427,
+        239,
+        1523,
+        272
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        100,
+        354
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/shield_bearer/idle/idle_001.png",
+      "source": "enemy",
+      "source_box": [
+        30,
+        314,
+        99,
+        411
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        144,
+        146
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/shield_bearer/idle/idle_002.png",
+      "source": "enemy",
+      "source_box": [
+        108,
+        314,
+        174,
+        411
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        149,
+        146
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/shield_bearer/idle/idle_003.png",
+      "source": "enemy",
+      "source_box": [
+        181,
+        315,
+        247,
+        410
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        149,
+        149
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/shield_bearer/move/move_001.png",
+      "source": "enemy",
+      "source_box": [
+        284,
+        315,
+        359,
+        410
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        134,
+        149
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/shield_bearer/move/move_002.png",
+      "source": "enemy",
+      "source_box": [
+        362,
+        316,
+        431,
+        410
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        144,
+        152
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/shield_bearer/move/move_003.png",
+      "source": "enemy",
+      "source_box": [
+        437,
+        317,
+        495,
+        410
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        162,
+        156
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/shield_bearer/move/move_004.png",
+      "source": "enemy",
+      "source_box": [
+        499,
+        317,
+        559,
+        409
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        158,
+        156
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/shield_bearer/attack/attack_001.png",
+      "source": "enemy",
+      "source_box": [
+        584,
+        315,
+        649,
+        411
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        150,
+        149
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/shield_bearer/attack/attack_002.png",
+      "source": "enemy",
+      "source_box": [
+        666,
+        318,
+        733,
+        411
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        147,
+        159
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/shield_bearer/attack/attack_003.png",
+      "source": "enemy",
+      "source_box": [
+        752,
+        321,
+        816,
+        410
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        152,
+        168
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/shield_bearer/attack/attack_004.png",
+      "source": "enemy",
+      "source_box": [
+        828,
+        329,
+        912,
+        410
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        120,
+        194
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/shield_bearer/attack/attack_005.png",
+      "source": "enemy",
+      "source_box": [
+        905,
+        330,
+        992,
+        410
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        115,
+        198
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/shield_bearer/hurt/hurt_001.png",
+      "source": "enemy",
+      "source_box": [
+        1041,
+        323,
+        1101,
+        409
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        158,
+        175
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/shield_bearer/hurt/hurt_002.png",
+      "source": "enemy",
+      "source_box": [
+        1110,
+        327,
+        1166,
+        409
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        165,
+        188
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/shield_bearer/hurt/hurt_003.png",
+      "source": "enemy",
+      "source_box": [
+        1173,
+        327,
+        1235,
+        409
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        155,
+        188
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/shield_bearer/defeat/defeat_001.png",
+      "source": "enemy",
+      "source_box": [
+        1252,
+        348,
+        1336,
+        406
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        120,
+        256
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/shield_bearer/defeat/defeat_002.png",
+      "source": "enemy",
+      "source_box": [
+        1339,
+        364,
+        1428,
+        407
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        111,
+        308
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/shield_bearer/defeat/defeat_003.png",
+      "source": "enemy",
+      "source_box": [
+        1429,
+        373,
+        1523,
+        408
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        103,
+        338
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/archer/idle/idle_001.png",
+      "source": "enemy",
+      "source_box": [
+        17,
+        450,
+        88,
+        552
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        141,
+        130
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/archer/idle/idle_002.png",
+      "source": "enemy",
+      "source_box": [
+        97,
+        450,
+        163,
+        552
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        149,
+        130
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/archer/idle/idle_003.png",
+      "source": "enemy",
+      "source_box": [
+        172,
+        450,
+        236,
+        552
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        152,
+        130
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/archer/move/move_001.png",
+      "source": "enemy",
+      "source_box": [
+        270,
+        454,
+        334,
+        552
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        152,
+        142
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/archer/move/move_002.png",
+      "source": "enemy",
+      "source_box": [
+        342,
+        454,
+        404,
+        551
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        155,
+        142
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/archer/move/move_003.png",
+      "source": "enemy",
+      "source_box": [
+        414,
+        455,
+        476,
+        551
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        155,
+        146
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/archer/move/move_004.png",
+      "source": "enemy",
+      "source_box": [
+        485,
+        455,
+        540,
+        551
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        167,
+        146
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/archer/attack/attack_001.png",
+      "source": "enemy",
+      "source_box": [
+        573,
+        450,
+        655,
+        552
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        123,
+        130
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/archer/attack/attack_002.png",
+      "source": "enemy",
+      "source_box": [
+        663,
+        452,
+        740,
+        552
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        131,
+        136
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/archer/attack/attack_003.png",
+      "source": "enemy",
+      "source_box": [
+        755,
+        454,
+        839,
+        552
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        120,
+        142
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/archer/attack/attack_004.png",
+      "source": "enemy",
+      "source_box": [
+        842,
+        449,
+        920,
+        552
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        129,
+        126
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/archer/hurt/hurt_001.png",
+      "source": "enemy",
+      "source_box": [
+        1032,
+        468,
+        1096,
+        552
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        152,
+        188
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/archer/hurt/hurt_002.png",
+      "source": "enemy",
+      "source_box": [
+        1106,
+        469,
+        1164,
+        552
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        162,
+        191
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/archer/hurt/hurt_003.png",
+      "source": "enemy",
+      "source_box": [
+        1178,
+        472,
+        1238,
+        551
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        158,
+        201
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/archer/defeat/defeat_001.png",
+      "source": "enemy",
+      "source_box": [
+        1252,
+        491,
+        1330,
+        552
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        129,
+        263
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/archer/defeat/defeat_002.png",
+      "source": "enemy",
+      "source_box": [
+        1335,
+        512,
+        1421,
+        549
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        116,
+        331
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/archer/defeat/defeat_003.png",
+      "source": "enemy",
+      "source_box": [
+        1426,
+        517,
+        1523,
+        551
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.25,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        98,
+        347
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/heavy_guard/idle/idle_001.png",
+      "source": "enemy",
+      "source_box": [
+        21,
+        594,
+        85,
+        713
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        157,
+        92
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/heavy_guard/idle/idle_002.png",
+      "source": "enemy",
+      "source_box": [
+        105,
+        594,
+        168,
+        713
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        158,
+        92
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/heavy_guard/idle/idle_003.png",
+      "source": "enemy",
+      "source_box": [
+        181,
+        594,
+        244,
+        713
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        158,
+        92
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/heavy_guard/move/move_001.png",
+      "source": "enemy",
+      "source_box": [
+        284,
+        598,
+        349,
+        713
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        155,
+        104
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/heavy_guard/move/move_002.png",
+      "source": "enemy",
+      "source_box": [
+        361,
+        599,
+        421,
+        713
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        163,
+        107
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/heavy_guard/move/move_003.png",
+      "source": "enemy",
+      "source_box": [
+        428,
+        600,
+        489,
+        712
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        161,
+        110
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/heavy_guard/move/move_004.png",
+      "source": "enemy",
+      "source_box": [
+        491,
+        602,
+        556,
+        712
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        155,
+        116
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/heavy_guard/attack/attack_001.png",
+      "source": "enemy",
+      "source_box": [
+        591,
+        584,
+        685,
+        713
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        110,
+        60
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/heavy_guard/attack/attack_002.png",
+      "source": "enemy",
+      "source_box": [
+        680,
+        589,
+        803,
+        713
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        65,
+        76
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/heavy_guard/attack/attack_003.png",
+      "source": "enemy",
+      "source_box": [
+        770,
+        631,
+        895,
+        712
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        62,
+        206
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/heavy_guard/attack/attack_004.png",
+      "source": "enemy",
+      "source_box": [
+        889,
+        647,
+        1010,
+        713
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        68,
+        256
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/heavy_guard/hurt/hurt_001.png",
+      "source": "enemy",
+      "source_box": [
+        1039,
+        617,
+        1102,
+        710
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        158,
+        163
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/heavy_guard/hurt/hurt_002.png",
+      "source": "enemy",
+      "source_box": [
+        1116,
+        618,
+        1182,
+        711
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        154,
+        166
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/heavy_guard/hurt/hurt_003.png",
+      "source": "enemy",
+      "source_box": [
+        1179,
+        622,
+        1260,
+        711
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        130,
+        178
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/heavy_guard/defeat/defeat_001.png",
+      "source": "enemy",
+      "source_box": [
+        1257,
+        653,
+        1339,
+        711
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        129,
+        274
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/heavy_guard/defeat/defeat_002.png",
+      "source": "enemy",
+      "source_box": [
+        1342,
+        669,
+        1427,
+        712
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        124,
+        324
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/heavy_guard/defeat/defeat_003.png",
+      "source": "enemy",
+      "source_box": [
+        1430,
+        678,
+        1524,
+        711
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 3.1,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        110,
+        352
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/luu_hoang_thao/idle/idle_001.png",
+      "source": "enemy",
+      "source_box": [
+        7,
+        791,
+        101,
+        923
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 2.7,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        129,
+        102
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/luu_hoang_thao/idle/idle_002.png",
+      "source": "enemy",
+      "source_box": [
+        104,
+        791,
+        196,
+        922
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 2.7,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        132,
+        102
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/luu_hoang_thao/idle/idle_003.png",
+      "source": "enemy",
+      "source_box": [
+        199,
+        792,
+        288,
+        922
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 2.7,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        136,
+        105
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/luu_hoang_thao/move/move_001.png",
+      "source": "enemy",
+      "source_box": [
+        292,
+        791,
+        380,
+        921
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 2.7,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        137,
+        102
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/luu_hoang_thao/move/move_002.png",
+      "source": "enemy",
+      "source_box": [
+        383,
+        791,
+        455,
+        921
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 2.7,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        159,
+        102
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/luu_hoang_thao/move/move_003.png",
+      "source": "enemy",
+      "source_box": [
+        457,
+        796,
+        543,
+        922
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 2.7,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        140,
+        116
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/luu_hoang_thao/attack/attack_001.png",
+      "source": "enemy",
+      "source_box": [
+        548,
+        751,
+        634,
+        922
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 2.7,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        140,
+        0
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/luu_hoang_thao/attack/attack_002.png",
+      "source": "enemy",
+      "source_box": [
+        637,
+        767,
+        721,
+        922
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 2.7,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        143,
+        38
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/luu_hoang_thao/attack/attack_003.png",
+      "source": "enemy",
+      "source_box": [
+        723,
+        827,
+        848,
+        922
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 2.7,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        87,
+        200
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/luu_hoang_thao/attack/attack_004.png",
+      "source": "enemy",
+      "source_box": [
+        825,
+        835,
+        932,
+        922
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 2.7,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        112,
+        221
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/luu_hoang_thao/hurt/hurt_001.png",
+      "source": "enemy",
+      "source_box": [
+        938,
+        827,
+        1021,
+        921
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 2.7,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        144,
+        200
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/luu_hoang_thao/hurt/hurt_002.png",
+      "source": "enemy",
+      "source_box": [
+        1025,
+        805,
+        1115,
+        922
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 2.7,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        134,
+        140
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/luu_hoang_thao/hurt/hurt_003.png",
+      "source": "enemy",
+      "source_box": [
+        1109,
+        814,
+        1190,
+        922
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 2.7,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        147,
+        164
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/luu_hoang_thao/defeat/defeat_001.png",
+      "source": "enemy",
+      "source_box": [
+        1197,
+        845,
+        1294,
+        921
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 2.7,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        125,
+        248
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/luu_hoang_thao/defeat/defeat_002.png",
+      "source": "enemy",
+      "source_box": [
+        1287,
+        862,
+        1397,
+        920
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 2.7,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        108,
+        294
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/characters/nam_han/luu_hoang_thao/defeat/defeat_003.png",
+      "source": "enemy",
+      "source_box": [
+        1402,
+        878,
+        1528,
+        920
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "quality": "low_resolution_animation_draft",
+      "scale": 2.7,
+      "approx_anchor": [
+        256,
+        448
+      ],
+      "offset": [
+        86,
+        337
+      ]
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/duong_tam_kha/pose_01.png",
+      "source": "atlas",
+      "source_box": [
+        35,
+        8,
+        114,
+        99
+      ],
+      "size": [
+        79,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/duong_tam_kha/pose_02.png",
+      "source": "atlas",
+      "source_box": [
+        114,
+        8,
+        182,
+        99
+      ],
+      "size": [
+        68,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/duong_tam_kha/pose_03.png",
+      "source": "atlas",
+      "source_box": [
+        182,
+        8,
+        242,
+        99
+      ],
+      "size": [
+        60,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/duong_tam_kha/pose_04.png",
+      "source": "atlas",
+      "source_box": [
+        242,
+        8,
+        300,
+        99
+      ],
+      "size": [
+        58,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/duong_tam_kha/pose_05.png",
+      "source": "atlas",
+      "source_box": [
+        300,
+        8,
+        367,
+        99
+      ],
+      "size": [
+        67,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/duong_tam_kha/pose_06.png",
+      "source": "atlas",
+      "source_box": [
+        367,
+        8,
+        451,
+        99
+      ],
+      "size": [
+        84,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/duong_tam_kha/pose_07.png",
+      "source": "atlas",
+      "source_box": [
+        451,
+        8,
+        521,
+        99
+      ],
+      "size": [
+        70,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/duong_tam_kha/pose_08.png",
+      "source": "atlas",
+      "source_box": [
+        521,
+        8,
+        618,
+        99
+      ],
+      "size": [
+        97,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/duong_tam_kha/pose_09.png",
+      "source": "atlas",
+      "source_box": [
+        618,
+        8,
+        675,
+        99
+      ],
+      "size": [
+        57,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/duong_tam_kha/pose_10.png",
+      "source": "atlas",
+      "source_box": [
+        675,
+        8,
+        760,
+        99
+      ],
+      "size": [
+        85,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/scout/pose_01.png",
+      "source": "atlas",
+      "source_box": [
+        790,
+        8,
+        866,
+        99
+      ],
+      "size": [
+        76,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/scout/pose_02.png",
+      "source": "atlas",
+      "source_box": [
+        866,
+        8,
+        931,
+        99
+      ],
+      "size": [
+        65,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/scout/pose_03.png",
+      "source": "atlas",
+      "source_box": [
+        931,
+        8,
+        995,
+        99
+      ],
+      "size": [
+        64,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/scout/pose_04.png",
+      "source": "atlas",
+      "source_box": [
+        995,
+        8,
+        1052,
+        99
+      ],
+      "size": [
+        57,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/scout/pose_05.png",
+      "source": "atlas",
+      "source_box": [
+        1052,
+        8,
+        1113,
+        99
+      ],
+      "size": [
+        61,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/scout/pose_06.png",
+      "source": "atlas",
+      "source_box": [
+        1113,
+        8,
+        1195,
+        99
+      ],
+      "size": [
+        82,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/scout/pose_07.png",
+      "source": "atlas",
+      "source_box": [
+        1195,
+        8,
+        1276,
+        99
+      ],
+      "size": [
+        81,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/scout/pose_08.png",
+      "source": "atlas",
+      "source_box": [
+        1276,
+        8,
+        1353,
+        99
+      ],
+      "size": [
+        77,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/scout/pose_09.png",
+      "source": "atlas",
+      "source_box": [
+        1353,
+        8,
+        1421,
+        99
+      ],
+      "size": [
+        68,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/scout/pose_10.png",
+      "source": "atlas",
+      "source_box": [
+        1421,
+        8,
+        1490,
+        99
+      ],
+      "size": [
+        69,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/allies/scout/pose_11.png",
+      "source": "atlas",
+      "source_box": [
+        1490,
+        8,
+        1528,
+        99
+      ],
+      "size": [
+        38,
+        91
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/watchtower_intact.png",
+      "source": "atlas",
+      "source_box": [
+        8,
+        282,
+        99,
+        409
+      ],
+      "size": [
+        91,
+        127
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/watchtower_no_flag.png",
+      "source": "atlas",
+      "source_box": [
+        100,
+        287,
+        176,
+        409
+      ],
+      "size": [
+        76,
+        122
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/watchtower_damaged.png",
+      "source": "atlas",
+      "source_box": [
+        180,
+        301,
+        252,
+        409
+      ],
+      "size": [
+        72,
+        108
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/watchtower_debris.png",
+      "source": "atlas",
+      "source_box": [
+        253,
+        344,
+        324,
+        409
+      ],
+      "size": [
+        71,
+        65
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/fence_intact.png",
+      "source": "atlas",
+      "source_box": [
+        319,
+        291,
+        399,
+        347
+      ],
+      "size": [
+        80,
+        56
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/fence_damaged.png",
+      "source": "atlas",
+      "source_box": [
+        403,
+        297,
+        465,
+        348
+      ],
+      "size": [
+        62,
+        51
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/fence_broken.png",
+      "source": "atlas",
+      "source_box": [
+        470,
+        297,
+        527,
+        348
+      ],
+      "size": [
+        57,
+        51
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/barrel_intact.png",
+      "source": "atlas",
+      "source_box": [
+        536,
+        290,
+        587,
+        347
+      ],
+      "size": [
+        51,
+        57
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/barrel_damaged.png",
+      "source": "atlas",
+      "source_box": [
+        591,
+        294,
+        643,
+        346
+      ],
+      "size": [
+        52,
+        52
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/barrel_debris.png",
+      "source": "atlas",
+      "source_box": [
+        646,
+        288,
+        717,
+        348
+      ],
+      "size": [
+        71,
+        60
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/crate_intact.png",
+      "source": "atlas",
+      "source_box": [
+        739,
+        294,
+        798,
+        346
+      ],
+      "size": [
+        59,
+        52
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/crate_damaged.png",
+      "source": "atlas",
+      "source_box": [
+        802,
+        294,
+        861,
+        346
+      ],
+      "size": [
+        59,
+        52
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/crate_debris.png",
+      "source": "atlas",
+      "source_box": [
+        864,
+        289,
+        947,
+        348
+      ],
+      "size": [
+        83,
+        59
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/barrel_intact_alt.png",
+      "source": "atlas",
+      "source_box": [
+        342,
+        350,
+        390,
+        407
+      ],
+      "size": [
+        48,
+        57
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/barrel_damaged_alt.png",
+      "source": "atlas",
+      "source_box": [
+        397,
+        348,
+        446,
+        407
+      ],
+      "size": [
+        49,
+        59
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/barrel_debris_alt.png",
+      "source": "atlas",
+      "source_box": [
+        447,
+        355,
+        514,
+        407
+      ],
+      "size": [
+        67,
+        52
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/cart_intact.png",
+      "source": "atlas",
+      "source_box": [
+        540,
+        349,
+        642,
+        406
+      ],
+      "size": [
+        102,
+        57
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/cart_damaged.png",
+      "source": "atlas",
+      "source_box": [
+        642,
+        349,
+        740,
+        406
+      ],
+      "size": [
+        98,
+        57
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/pot_intact.png",
+      "source": "atlas",
+      "source_box": [
+        760,
+        349,
+        807,
+        407
+      ],
+      "size": [
+        47,
+        58
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/pot_damaged.png",
+      "source": "atlas",
+      "source_box": [
+        850,
+        353,
+        891,
+        407
+      ],
+      "size": [
+        41,
+        54
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/pot_debris.png",
+      "source": "atlas",
+      "source_box": [
+        890,
+        355,
+        937,
+        407
+      ],
+      "size": [
+        47,
+        52
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/fish_rack_intact.png",
+      "source": "atlas",
+      "source_box": [
+        969,
+        290,
+        1084,
+        398
+      ],
+      "size": [
+        115,
+        108
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/fish_rack_damaged.png",
+      "source": "atlas",
+      "source_box": [
+        1091,
+        292,
+        1198,
+        397
+      ],
+      "size": [
+        107,
+        105
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/fish_rack_broken.png",
+      "source": "atlas",
+      "source_box": [
+        1200,
+        303,
+        1317,
+        396
+      ],
+      "size": [
+        117,
+        93
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/brazier_lit.png",
+      "source": "atlas",
+      "source_box": [
+        1318,
+        287,
+        1386,
+        383
+      ],
+      "size": [
+        68,
+        96
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/brazier_smoldering.png",
+      "source": "atlas",
+      "source_box": [
+        1389,
+        287,
+        1452,
+        384
+      ],
+      "size": [
+        63,
+        97
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/props/brazier_debris.png",
+      "source": "atlas",
+      "source_box": [
+        1452,
+        285,
+        1524,
+        383
+      ],
+      "size": [
+        72,
+        98
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/tide/stakes_state_01.png",
+      "source": "atlas",
+      "source_box": [
+        11,
+        426,
+        179,
+        499
+      ],
+      "size": [
+        168,
+        73
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "opaque_crop"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/tide/stakes_state_02.png",
+      "source": "atlas",
+      "source_box": [
+        186,
+        426,
+        334,
+        499
+      ],
+      "size": [
+        148,
+        73
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "opaque_crop"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/tide/stakes_state_03.png",
+      "source": "atlas",
+      "source_box": [
+        340,
+        426,
+        490,
+        499
+      ],
+      "size": [
+        150,
+        73
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "opaque_crop"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/tide/stakes_state_04.png",
+      "source": "atlas",
+      "source_box": [
+        496,
+        426,
+        647,
+        499
+      ],
+      "size": [
+        151,
+        73
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "opaque_crop"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/tide/stakes_state_05.png",
+      "source": "atlas",
+      "source_box": [
+        653,
+        426,
+        805,
+        499
+      ],
+      "size": [
+        152,
+        73
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "opaque_crop"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/tide/stakes_state_06.png",
+      "source": "atlas",
+      "source_box": [
+        810,
+        426,
+        980,
+        499
+      ],
+      "size": [
+        170,
+        73
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "opaque_crop"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/tide/stakes_state_07.png",
+      "source": "atlas",
+      "source_box": [
+        987,
+        426,
+        1174,
+        499
+      ],
+      "size": [
+        187,
+        73
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "opaque_crop"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/tide/stakes_state_08.png",
+      "source": "atlas",
+      "source_box": [
+        1182,
+        426,
+        1348,
+        499
+      ],
+      "size": [
+        166,
+        73
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "opaque_crop"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/tide/stakes_state_09.png",
+      "source": "atlas",
+      "source_box": [
+        1354,
+        426,
+        1524,
+        499
+      ],
+      "size": [
+        170,
+        73
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "opaque_crop"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/effects/wave/wave_01.png",
+      "source": "atlas",
+      "source_box": [
+        12,
+        507,
+        95,
+        548
+      ],
+      "size": [
+        83,
+        41
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/effects/wave/wave_02.png",
+      "source": "atlas",
+      "source_box": [
+        95,
+        507,
+        178,
+        548
+      ],
+      "size": [
+        83,
+        41
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/effects/wave/wave_03.png",
+      "source": "atlas",
+      "source_box": [
+        178,
+        507,
+        267,
+        548
+      ],
+      "size": [
+        89,
+        41
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/effects/wave/wave_04.png",
+      "source": "atlas",
+      "source_box": [
+        267,
+        507,
+        351,
+        548
+      ],
+      "size": [
+        84,
+        41
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/effects/wave/wave_05.png",
+      "source": "atlas",
+      "source_box": [
+        351,
+        507,
+        441,
+        548
+      ],
+      "size": [
+        90,
+        41
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/effects/splash/splash_01.png",
+      "source": "atlas",
+      "source_box": [
+        453,
+        502,
+        535,
+        548
+      ],
+      "size": [
+        82,
+        46
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/effects/splash/splash_02.png",
+      "source": "atlas",
+      "source_box": [
+        535,
+        502,
+        617,
+        548
+      ],
+      "size": [
+        82,
+        46
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/effects/splash/splash_03.png",
+      "source": "atlas",
+      "source_box": [
+        617,
+        502,
+        698,
+        548
+      ],
+      "size": [
+        81,
+        46
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/effects/splash/splash_04.png",
+      "source": "atlas",
+      "source_box": [
+        698,
+        502,
+        778,
+        548
+      ],
+      "size": [
+        80,
+        46
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/effects/splash/splash_05.png",
+      "source": "atlas",
+      "source_box": [
+        778,
+        502,
+        861,
+        548
+      ],
+      "size": [
+        83,
+        46
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/effects/splash/splash_06.png",
+      "source": "atlas",
+      "source_box": [
+        861,
+        502,
+        952,
+        548
+      ],
+      "size": [
+        91,
+        46
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/effects/ripple/ripple_01.png",
+      "source": "atlas",
+      "source_box": [
+        969,
+        510,
+        1047,
+        548
+      ],
+      "size": [
+        78,
+        38
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/effects/ripple/ripple_02.png",
+      "source": "atlas",
+      "source_box": [
+        1047,
+        510,
+        1128,
+        548
+      ],
+      "size": [
+        81,
+        38
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/effects/ripple/ripple_03.png",
+      "source": "atlas",
+      "source_box": [
+        1128,
+        510,
+        1209,
+        548
+      ],
+      "size": [
+        81,
+        38
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/story/strategy.png",
+      "source": "atlas",
+      "source_box": [
+        11,
+        558,
+        310,
+        677
+      ],
+      "size": [
+        299,
+        119
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "opaque_crop"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/story/prepare_stakes.png",
+      "source": "atlas",
+      "source_box": [
+        323,
+        558,
+        618,
+        677
+      ],
+      "size": [
+        295,
+        119
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "opaque_crop"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/story/fleet_arrives.png",
+      "source": "atlas",
+      "source_box": [
+        628,
+        558,
+        906,
+        677
+      ],
+      "size": [
+        278,
+        119
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "opaque_crop"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/story/battle.png",
+      "source": "atlas",
+      "source_box": [
+        918,
+        558,
+        1209,
+        677
+      ],
+      "size": [
+        291,
+        119
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "opaque_crop"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/story/victory.png",
+      "source": "atlas",
+      "source_box": [
+        1223,
+        558,
+        1524,
+        677
+      ],
+      "size": [
+        301,
+        119
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "opaque_crop"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/portraits/ngo_quyen/expression_01.png",
+      "source": "atlas",
+      "source_box": [
+        3,
+        688,
+        97,
+        777
+      ],
+      "size": [
+        94,
+        89
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/portraits/ngo_quyen/expression_02.png",
+      "source": "atlas",
+      "source_box": [
+        97,
+        688,
+        182,
+        777
+      ],
+      "size": [
+        85,
+        89
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/portraits/ngo_quyen/expression_03.png",
+      "source": "atlas",
+      "source_box": [
+        182,
+        688,
+        264,
+        777
+      ],
+      "size": [
+        82,
+        89
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/portraits/ngo_quyen/expression_04.png",
+      "source": "atlas",
+      "source_box": [
+        264,
+        688,
+        345,
+        777
+      ],
+      "size": [
+        81,
+        89
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/portraits/ngo_quyen/expression_05.png",
+      "source": "atlas",
+      "source_box": [
+        345,
+        688,
+        427,
+        777
+      ],
+      "size": [
+        82,
+        89
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/portraits/ngo_quyen/expression_06.png",
+      "source": "atlas",
+      "source_box": [
+        427,
+        688,
+        513,
+        777
+      ],
+      "size": [
+        86,
+        89
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/portraits/duong_tam_kha/expression_01.png",
+      "source": "atlas",
+      "source_box": [
+        523,
+        688,
+        606,
+        777
+      ],
+      "size": [
+        83,
+        89
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/portraits/duong_tam_kha/expression_02.png",
+      "source": "atlas",
+      "source_box": [
+        606,
+        688,
+        687,
+        777
+      ],
+      "size": [
+        81,
+        89
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/portraits/duong_tam_kha/expression_03.png",
+      "source": "atlas",
+      "source_box": [
+        687,
+        688,
+        771,
+        777
+      ],
+      "size": [
+        84,
+        89
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/portraits/duong_tam_kha/expression_04.png",
+      "source": "atlas",
+      "source_box": [
+        771,
+        688,
+        853,
+        777
+      ],
+      "size": [
+        82,
+        89
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/portraits/duong_tam_kha/expression_05.png",
+      "source": "atlas",
+      "source_box": [
+        853,
+        688,
+        934,
+        777
+      ],
+      "size": [
+        81,
+        89
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/portraits/scout/expression_01.png",
+      "source": "atlas",
+      "source_box": [
+        940,
+        688,
+        1020,
+        777
+      ],
+      "size": [
+        80,
+        89
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/portraits/scout/expression_02.png",
+      "source": "atlas",
+      "source_box": [
+        1020,
+        688,
+        1097,
+        777
+      ],
+      "size": [
+        77,
+        89
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/portraits/scout/expression_03.png",
+      "source": "atlas",
+      "source_box": [
+        1097,
+        688,
+        1177,
+        777
+      ],
+      "size": [
+        80,
+        89
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/portraits/scout/expression_04.png",
+      "source": "atlas",
+      "source_box": [
+        1177,
+        688,
+        1251,
+        777
+      ],
+      "size": [
+        74,
+        89
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/portraits/scout/expression_05.png",
+      "source": "atlas",
+      "source_box": [
+        1251,
+        688,
+        1330,
+        777
+      ],
+      "size": [
+        79,
+        89
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/hud_reference.png",
+      "source": "atlas",
+      "source_box": [
+        12,
+        790,
+        310,
+        895
+      ],
+      "size": [
+        298,
+        105
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/health_bar_full.png",
+      "source": "atlas",
+      "source_box": [
+        19,
+        902,
+        207,
+        936
+      ],
+      "size": [
+        188,
+        34
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/resource_bar_full.png",
+      "source": "atlas",
+      "source_box": [
+        19,
+        937,
+        177,
+        966
+      ],
+      "size": [
+        158,
+        29
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/banner_red.png",
+      "source": "atlas",
+      "source_box": [
+        214,
+        903,
+        310,
+        937
+      ],
+      "size": [
+        96,
+        34
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/banner_teal.png",
+      "source": "atlas",
+      "source_box": [
+        215,
+        938,
+        308,
+        966
+      ],
+      "size": [
+        93,
+        28
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/dialogue_frame.png",
+      "source": "atlas",
+      "source_box": [
+        319,
+        864,
+        596,
+        974
+      ],
+      "size": [
+        277,
+        110
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/button_red.png",
+      "source": "atlas",
+      "source_box": [
+        602,
+        866,
+        759,
+        923
+      ],
+      "size": [
+        157,
+        57
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/button_teal.png",
+      "source": "atlas",
+      "source_box": [
+        602,
+        929,
+        755,
+        976
+      ],
+      "size": [
+        153,
+        47
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/nameplate.png",
+      "source": "atlas",
+      "source_box": [
+        763,
+        863,
+        931,
+        917
+      ],
+      "size": [
+        168,
+        54
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/button_small_red.png",
+      "source": "atlas",
+      "source_box": [
+        763,
+        923,
+        861,
+        952
+      ],
+      "size": [
+        98,
+        29
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/button_small_red_alt.png",
+      "source": "atlas",
+      "source_box": [
+        763,
+        954,
+        861,
+        980
+      ],
+      "size": [
+        98,
+        26
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/button_small_red_alt2.png",
+      "source": "atlas",
+      "source_box": [
+        763,
+        982,
+        861,
+        1010
+      ],
+      "size": [
+        98,
+        28
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/bar_gold.png",
+      "source": "atlas",
+      "source_box": [
+        878,
+        978,
+        1039,
+        1014
+      ],
+      "size": [
+        161,
+        36
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/arrow_left.png",
+      "source": "atlas",
+      "source_box": [
+        940,
+        866,
+        969,
+        906
+      ],
+      "size": [
+        29,
+        40
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/diamond.png",
+      "source": "atlas",
+      "source_box": [
+        970,
+        868,
+        994,
+        906
+      ],
+      "size": [
+        24,
+        38
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/arrow_right.png",
+      "source": "atlas",
+      "source_box": [
+        996,
+        865,
+        1023,
+        906
+      ],
+      "size": [
+        27,
+        41
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/audio.png",
+      "source": "atlas",
+      "source_box": [
+        878,
+        926,
+        934,
+        975
+      ],
+      "size": [
+        56,
+        49
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/fullscreen.png",
+      "source": "atlas",
+      "source_box": [
+        938,
+        926,
+        984,
+        975
+      ],
+      "size": [
+        46,
+        49
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/settings.png",
+      "source": "atlas",
+      "source_box": [
+        985,
+        925,
+        1037,
+        977
+      ],
+      "size": [
+        52,
+        52
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/ability_sword.png",
+      "source": "atlas",
+      "source_box": [
+        320,
+        797,
+        382,
+        858
+      ],
+      "size": [
+        62,
+        61
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/ability_wave.png",
+      "source": "atlas",
+      "source_box": [
+        388,
+        797,
+        450,
+        858
+      ],
+      "size": [
+        62,
+        61
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/ability_dash.png",
+      "source": "atlas",
+      "source_box": [
+        455,
+        797,
+        517,
+        858
+      ],
+      "size": [
+        62,
+        61
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/ability_special.png",
+      "source": "atlas",
+      "source_box": [
+        524,
+        797,
+        588,
+        858
+      ],
+      "size": [
+        64,
+        61
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/pickup_bag.png",
+      "source": "atlas",
+      "source_box": [
+        605,
+        800,
+        655,
+        854
+      ],
+      "size": [
+        50,
+        54
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/pickup_gourd.png",
+      "source": "atlas",
+      "source_box": [
+        654,
+        798,
+        695,
+        854
+      ],
+      "size": [
+        41,
+        56
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/pickup_scroll.png",
+      "source": "atlas",
+      "source_box": [
+        700,
+        799,
+        748,
+        854
+      ],
+      "size": [
+        48,
+        55
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/pickup_book.png",
+      "source": "atlas",
+      "source_box": [
+        749,
+        798,
+        800,
+        854
+      ],
+      "size": [
+        51,
+        56
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/pickup_lotus.png",
+      "source": "atlas",
+      "source_box": [
+        804,
+        797,
+        856,
+        854
+      ],
+      "size": [
+        52,
+        57
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/pickup_coin.png",
+      "source": "atlas",
+      "source_box": [
+        856,
+        797,
+        907,
+        854
+      ],
+      "size": [
+        51,
+        57
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/pickup_cloud.png",
+      "source": "atlas",
+      "source_box": [
+        910,
+        797,
+        970,
+        854
+      ],
+      "size": [
+        60,
+        57
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/ui/pickup_fire.png",
+      "source": "atlas",
+      "source_box": [
+        973,
+        796,
+        1022,
+        854
+      ],
+      "size": [
+        49,
+        58
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "approximate_paper_removal"
+    },
+    {
+      "path": "assets/art/processed_v03/drafts/marketing/key_art.png",
+      "source": "atlas",
+      "source_box": [
+        1065,
+        791,
+        1525,
+        1012
+      ],
+      "size": [
+        460,
+        221
+      ],
+      "quality": "atlas_crop_draft",
+      "background": "opaque_crop"
+    }
+  ],
+  "counts": {
+    "processed_draft": 28,
+    "incomplete_sequence": 7,
+    "low_resolution_animation_draft": 103,
+    "atlas_crop_draft": 124
+  },
+  "notes": "All frames provisional. Atlas crops not production assets."
+}
