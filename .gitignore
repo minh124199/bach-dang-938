@@ -1,6 +1,12 @@
 .godot/
 .import/
+# Godot-generated resource sidecars
+*.import
+*.uid
+*.translation
 export_presets.local.cfg
+# Machine-specific setup evidence
+toolchain/VERIFICATION.md
 *.tmp
 *.log
 .env
@@ -16,6 +22,7 @@ build/
 dist/
 .idea/workspace.xml
 .idea/shelf/
+.idea/doctool/stamp-*.txt
 
 # Native generated outputs (do not ignore a future pinned submodule)
 native/bin/
