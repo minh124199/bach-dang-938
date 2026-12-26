@@ -1,0 +1,7 @@
+# ADR-003 — Research-derived toolchain baseline (24 December 2026)
+Status: candidate adopted for v1.3 configuration; acceptance pending installation, ABI, smoke and export checks. Supersedes version TBD in ADR-002, not its language choice.
+- Production candidate Godot 4.7.2 + matching templates, godot-cpp 10.0.1 API 4.7, C++17, single precision, SCons; exact pins in root lock. Use Godot 4.8 only in a separate evaluation worktree. Fallback binding 10.0.0 requires approved lock change and regression checks.
+- Prefer standard Web Safe GDScript fallback, no threads/extensions; desktop native optimization optional, browser-native experimental. Compatibility renderer is the shared baseline. Confirm actual booth OS and judge distribution with human.
+- Activate the smallest bridge during SETUP-CPP-001 only after real debug/release artifacts exist. Avoid static references to optional extension classes. Fail required-native tests on fallback; force fallback separately. No wholesale port to C++.
+- Keep existing four PO catalogs authoritative, rather than switching to CSV immediately. Generate a review CSV only if useful; no duplicate imported catalogs. This is a deliberate deviation from the report's proposed CSV migration to reduce churn and preserve validation. Bundle license-approved language-specific fonts before release; no font binaries provided.
+- Sources: [research summary](../../research/godot-toolchain-compatibility.md). Unknown full SHAs/checksums/compiler patches are setup tasks, not fabricated values.

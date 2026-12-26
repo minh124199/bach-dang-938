@@ -1,0 +1,9 @@
+---
+name: godot-performance
+description: Profile Godot workloads, choose GDScript or C++ based on evidence, and verify end-to-end performance and behavior before native migration.
+---
+Read docs/PERFORMANCE.md and docs/HYBRID_GODOT.md. Identify target device, frame budget, workload, fixed fixtures and current baseline. Profile before optimizing; classify CPU/GPU/I/O, algorithmic, allocation, node or boundary cost. Prefer engine-native APIs, simpler algorithms and GDScript improvements where sufficient. If CPU-bound custom work remains, propose a bounded native contract with expected benefit and export cost; require approval. Do not port tightly coupled gameplay just to use C++.
+Split API/fixtures first, then independent core/adapter/script tasks as ownership permits; keep one binding/build owner. Route routine GDScript to balanced; native ABI, memory, concurrency and critical review to stronger model when justified. Use deterministic compilers/tests instead of inference. Keep context small; do not feed generated SDK code by default.
+Verify equivalent outputs and real frame time, including marshaling, warmup, repeated trials, release-equivalent configuration and target exports. Record p50/p95/p99, workload, toolchain, memory, costs and noise when available. Reject changes that fail correctness, agreed benefit or portability. Capture evidence; do not invent speedup or claim an unmeasured sample is faster.
+
+Initial project migration heuristics (not engine requirements): a measured hotspot consumes at least 10% of CPU frame budget or causes target-breaking spikes; a candidate native kernel improves by ~2x or delivers a meaningful end-to-end frame improvement including marshaling. Keep correctness, fallback parity, platform exports, memory and debugging cost as gates. Document exceptions and validate on reference hardware.

@@ -1,0 +1,1 @@
+task_id,date,base_commit,strategy,agent,model,effort,input_tokens,output_tokens,peak_context_pct,compactions,billing_unit,cost,elapsed_minutes,human_minutes,retries,accepted,tests_result,regressions,integration_minutes,notes

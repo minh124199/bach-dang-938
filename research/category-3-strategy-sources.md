@@ -1,0 +1,38 @@
+# Source links from original report metadata
+These are recovered source URLs, not claim-level citations or newly verified sources.
+
+- Cloud9 x JetBrains: Sky's The Limit Hackathon 2026: Scout smarter. Draft sharper. Build with JetBrains. - Devpost: https://cloud9.devpost.com/rules
+- Cloud9 x JetBrains: Sky's The Limit Hackathon 2026: Scout smarter. Draft sharper. Build with JetBrains. - Devpost: https://cloud9.devpost.com/
+- Cloud9 x JetBrains: Sky's The Limit Hackathon 2026: Scout smarter. Draft sharper. Build with JetBrains. - Devpost: https://cloud9.devpost.com/?ref_feature=challenge&ref_medium=similar-hackathons
+- Cloud9 x JetBrains: Sky's The Limit Hackathon 2026: Scout smarter. Draft sharper. Build with JetBrains. - Devpost: https://cloud9.devpost.com/details/dates
+- Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 - USC Viterbi | Career Services: https://viterbicareers.usc.edu/cloud9-x-jetbrains-skys-the-limit-hackathon-2026/
+- Sky Scout Relay | Devpost: https://devpost.com/software/sky-scout-relay
+- Skyline Stack | Devpost: https://devpost.com/software/skyline-stack
+- JUNIE'S ARCADE | Devpost: https://devpost.com/software/junie-s-arcade
+- Cloud9 Flick Shot | Devpost: https://devpost.com/software/cloud9-flick-shot
+- Ascend | Devpost: https://devpost.com/software/ascend-16kfxt
+- cloud9-minigame | Devpost: https://devpost.com/software/cloud9-minigame
+- JetBrains Game Runner | Devpost: https://devpost.com/software/jetbrains-game-runner
+- Sky’s the Limit Hackathon: 180 Projects Connecting Developers and Esports - The JetBrains Blog: https://blog.jetbrains.com/blog/2026/04/16/sky-s-the-limit-hackathon-180-projects-connecting-developers-and-esports/
+- Sky’s the Limit: The Cloud9 × JetBrains Global Hackathon Is Live - The JetBrains Blog: https://blog.jetbrains.com/blog/2025/12/09/sky-s-the-limit-the-cloud9-jetbrains-global-hackathon-is-live/
+- Cloud9 x JetBrains: Sky's The Limit Hackathon 2025: Reimagine the future. Make it happen. With code. - Devpost: https://cloud9-25.devpost.com/project-gallery?page=8
+- Cloud9 x JetBrains Hackathon | Cloud9 Esports: https://cloud9.gg/case-study/jetbrains-hackathon/
+- Cloud Dash: Sky Relay | Devpost: https://devpost.com/software/cloud-dash-sky-relay
+- SCOUTED | Devpost: https://devpost.com/software/scouted
+- Skyline Priority | Devpost: https://devpost.com/software/skyline-priority
+- MindDiorama Arcade: Sky's The Limit | Devpost: https://devpost.com/software/minddiorama-arcade-sky-s-the-limit
+- SKYLINE OPS | Devpost: https://devpost.com/software/skyline-ops
+- Isolate: win the clutch, one fight at a time | Devpost: https://devpost.com/software/isolate-win-the-clutch-one-fight-at-a-time
+- SkyPulse C9 | Devpost: https://devpost.com/software/skypulse-c9
+- Sky Stack — Cloud9 Booth Game | Devpost: https://devpost.com/software/sky-stack-cloud9-booth-game
+- Orbit Again — Booth Rush | Devpost: https://devpost.com/software/orbit-again-booth-rush
+- SKYCALL | Devpost: https://devpost.com/software/skycall
+- CloudStrike Arcade | Devpost: https://devpost.com/software/cloudstrike-arcade
+- SKY STACKERS | Devpost: https://devpost.com/software/sky-stackers
+- Cloud9 Sound Challenge | Devpost: https://devpost.com/software/cloud9-sound-challenge
+- Jetloom 9 · Breakwater Cup | Devpost: https://devpost.com/software/jetloom-9-breakwater-cup
+- Callout Rush | Devpost: https://devpost.com/software/callout-rush
+- Cloud9 x JetBrains: Sky's The Limit Hackathon 2026: Scout smarter. Draft sharper. Build with JetBrains. - Devpost: https://cloud9.devpost.com/?ref_feature=challenge&ref_medium=discover
+- Click Circuit Java Swing mini game | Devpost: https://devpost.com/software/click-circuit-java-swing-mini-game
+- Cloud9 x JetBrains: Sky's The Limit Hackathon 2026: Scout smarter. Draft sharper. Build with JetBrains. - Devpost: https://cloud9.devpost.com/?ref_content=default&ref_feature=challenge&ref_medium=portfolio
+- SKYSTRIKE — 60-Second Aim Arena | Devpost: https://devpost.com/software/skystrike-60-second-aim-arena

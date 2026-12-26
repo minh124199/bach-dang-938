@@ -1,0 +1,38 @@
+# Candidate production baseline from Deep Research, 2026-12-24.
+# Full commit SHAs and artifact hashes must be recorded at setup before release.
+[godot]
+version = "4.7.2-stable"
+commit_prefix = "ed1daf0bf"
+export_templates = "4.7.2-stable"
+precision = "single"
+renderer = "gl_compatibility"
+experimental = "4.8-stable"
+[godot_cpp]
+version = "10.0.1-stable"
+commit_prefix = "7d69bf2"
+api_version = "4.7"
+fallback_version = "10.0.0-stable"
+fallback_commit_prefix = "507ed9d"
+[cpp]
+standard = 17
+[python]
+version = "3.14.11"
+[scons]
+version = "4.11.1"
+[cmake]
+version = "4.5.2"
+required = false
+[emscripten]
+version = "6.0.13"
+experimental_only = true
+[jetbrains]
+rider = "2026.3.2"
+air = "bundled"
+[ci]
+linux = "ubuntu-24.04"
+windows = "windows-2022"
+macos = "macos-15"
+[compiler]
+windows = "MSVC v143 14.44; SDK 22621 or newer"
+linux = "GCC 14; Clang 18 + LLD optional locally"
+macos = "Apple Clang; record exact Xcode and SDK"

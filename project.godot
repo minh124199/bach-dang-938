@@ -1,0 +1,23 @@
+; Candidate production baseline: Godot 4.7.2 stable. See toolchain.lock.toml.
+config_version=5
+
+[application]
+config/name="Sky's the Limit — Project Starter"
+run/main_scene="res://scenes/bootstrap.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[autoload]
+Localization="*res://scripts/localization.gd"
+
+[internationalization]
+locale/fallback="en"
+locale/translations=PackedStringArray("res://localization/en.po", "res://localization/vi.po", "res://localization/zh_CN.po", "res://localization/ja.po")
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

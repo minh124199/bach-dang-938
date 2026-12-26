@@ -1,0 +1,19 @@
+name: Starter kit structure
+on:
+  push:
+  pull_request:
+jobs:
+  setup-check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14.11'
+      - run: python tools/check_setup.py
+
+      - run: python tools/check_localization.py
+
+      - run: python tools/check_native_core.py
+
+      - run: python tools/check_toolchain.py

@@ -1,0 +1,19 @@
+# Localization — required product scope
+Decision: English (`en`), Vietnamese (`vi`), Simplified Chinese (`zh_CN`), Japanese (`ja`). English fallback. Language choice visible on title screen and in future pause/settings menu; display English / Tiếng Việt / 简体中文 / 日本語 regardless of active locale. First launch uses supported OS locale, else English. Switch without restarting or losing game state, save player preference, and preserve other settings. A failed save must be reported. This package implements the bootstrap selector; full title/pause menus and narrative content remain future work.
+
+## Implementation
+Godot 4 gettext `.po` catalogs registered in `project.godot`; `Localization` autoload uses `TranslationServer.set_locale()`. Use `tr("STABLE_KEY")` for dynamically generated UI and update cached strings on `language_changed` or translation-changed notification. Avoid baked text in art; separate text overlays. Use placeholders and full phrases, not string concatenation; maintain terminology, names, honorifics and historical nuance with a glossary. Do not assume the same CJK glyph forms across Chinese and Japanese. Reserve room for long Vietnamese and English strings; enable CJK line breaks and wrapping. Add audio/subtitles separately if voice is introduced.
+
+## Font release gate
+Prototype uses locale-specific `SystemFont` preferences and OS fallback. No font binaries are bundled. Before export, acquire and review licensed fonts covering Vietnamese diacritics and both CJK locale glyph sets (e.g. Noto Sans, Noto Sans CJK SC and JP), record license/attribution, bundle appropriate locale-specific resources and verify real glyph rendering on all target OS/browser exports. OS fallback is not guaranteed on web or all machines. Use a separate Latin display face only if all needed glyphs have fallback. Keep native-script language names legible even when the active locale differs. Enable appropriate CJK text-server data for target builds when needed. No clipped text, tofu boxes, wrong regional glyph forms, or lost diacritics in release builds.
+
+## Verification
+- Run `python tools/check_localization.py` and `python tools/check_setup.py` in CI.
+- Launch Godot; choose every language and confirm title/subtitle/label/status change instantly; close/reopen and confirm persisted locale. Confirm unsupported OS locale defaults to English, corrupt settings do not overwrite unrelated values, switching during a future active game preserves score/state, and keyboard/controller/touch can access the selector as applicable.
+- Verify font coverage, wrapping, viewport scaling, all native-script language names, screen readability and line breaks on native/export builds. Check Vietnamese tone marks and Chinese/Japanese typography.
+- Check every user-facing menu, tutorial, HUD, dialogue, result, credits, accessibility and error screen in all four locales. Require native-language review of translations. Story terminology and cultural adaptation depend on final concept.
+
+Sources: [Godot internationalization](https://docs.godotengine.org/en/stable/tutorials/i18n/internationalizing_games.html), [gettext in Godot 4](https://docs.godotengine.org/en/4.0/tutorials/i18n/localization_using_gettext.html), [SystemFont](https://docs.godotengine.org/en/4.0/classes/class_systemfont.html).
+
+## v1.3 compatibility gate
+Keep PO catalogs authoritative; no second imported CSV. The research proposed CSV for translator convenience, but migration is deferred to avoid duplicate keys/imports. Bundle approved licensed Latin/Vietnamese and separate SC/JP fonts, record versions/checksums/license, configure locale-specific theme fallback, and test actual web/desktop export for glyphs, wrapping and clipping. SystemFont is a desktop prototype only. See [font release checklist](../assets/ui/FONT_RELEASE.md).

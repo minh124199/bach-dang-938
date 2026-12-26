@@ -1,0 +1,12 @@
+# Performance evidence — [task]
+- Commit / candidate and baseline:
+- Hardware / OS / engine and renderer / build mode / resolution / SDK:
+- Workload / seed / fixtures / expected results:
+- Profiling trace / diagnosed bottleneck:
+- Warmup / repeat count / samples / measurement method:
+- Baseline median, p95/p99, memory / allocations:
+- Candidate median, p95/p99, memory / allocations (include marshaling):
+- Parity and regression test commands/results:
+- Target export checks:
+- Agreed benefit threshold / decision / uncertainties:
+- Raw artifact paths / human review:

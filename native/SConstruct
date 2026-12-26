@@ -1,0 +1,26 @@
+# SCons draft targeting the locked godot-cpp API; run from native/.
+# Invoke through tools/native_setup.py to verify dependency revision first.
+import os
+from pathlib import Path
+
+if not Path("godot-cpp/SConstruct").is_file():
+    print("Missing pinned godot-cpp. Run the approved fetch/setup step first.")
+    Exit(1)
+if ARGUMENTS.get("api_version", "4.7") != "4.7" or ARGUMENTS.get("precision", "single") != "single":
+    print("API/precision must match toolchain.lock.toml; use an approved lock-change branch.")
+    Exit(1)
+env = SConscript("godot-cpp/SConstruct", {"api_version": "4.7"})
+platform, arch, target = env["platform"], env["arch"], env["target"]
+if (platform, arch) not in [("linux", "x86_64"), ("windows", "x86_64"), ("macos", "arm64"), ("macos", "x86_64")]:
+    print("Unsupported desktop target; native web is a separate experiment.")
+    Exit(1)
+if target not in ("template_debug", "template_release"):
+    print("Use template_debug or template_release.")
+    Exit(1)
+env.Append(CPPPATH=["core", "bridge"])
+# Deliberately fixed naming rather than relying on godot-cpp suffix internals.
+suffix = {"windows": ".dll", "linux": ".so", "macos": ".dylib"}[platform]
+stem = f"sky_native.{platform}.{target}.{arch}"
+library = env.SharedLibrary(target=f"bin/{platform}/{stem}{suffix}",
+    source=Glob("core/*.cpp") + Glob("bridge/*.cpp"), SHLIBPREFIX="", SHLIBSUFFIX=suffix)
+Default(library)

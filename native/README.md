@@ -1,0 +1,2 @@
+# Native core and GDExtension
+C++17 core/tests remain standalone. `bridge/` is the existing minimal metrics binding; `SConstruct` is the research-aligned desktop build draft. See [build instructions](../docs/NATIVE_BUILD.md). Build both libraries, activate a generated local descriptor and execute `tests/native_smoke.gd`. The ZIP starts native-free to keep GDScript and web fallback usable. No binaries, SDK, or proven GDExtension build are bundled.

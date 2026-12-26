@@ -1,0 +1,16 @@
+Version 1.3 validation — 24 December 2026
+PASS: 47 required files, 14 skill metadata checks, main scene path (static).
+PASS: research-derived TOML lock/config consistency (not installed version verification).
+PASS: four locales x 27 matching nonempty keys, registrations, placeholders and bootstrap references (static).
+PASS: five portable C++ core cases with GCC 14.2, C++17 and strict warnings.
+PASS: same five core cases with address and undefined-behavior sanitizers.
+PASS: Python/SConstruct syntax compilation (not SCons execution).
+PASS: clean native-free web staging into a new directory, no native libraries/descriptors in staged output; not an engine export.
+PASS: 44 relative Markdown links outside original research exports resolve.
+PENDING: Godot editor, matching templates, Python 3.14.11, SCons, pinned godot-cpp, exact compiler/SDK and full upstream SHA/hash verification. Godot scripts, SCons native bridge, actual ABI/load, locale switching, settings persistence, release fonts, native-speaker review, real desktop/web exports, Rider debugging and CI matrix have not been run. Candidate native workflow is an inactive example. No full SDK/installer cache or release fonts included; no measured game performance improvement claimed.
+
+Version 1.4 validation — 25 December 2026
+PASS: 49 required files and 15 skill metadata checks; main scene path.
+PASS: static toolchain lock/config consistency; 4 locale catalogs x 27 keys.
+PASS: five portable C++ core cases (no Godot integration).
+Historical Homebrew cask and Godot archive inspected online; actual download/hash, macOS installation, Homebrew pin, matching export templates, local Godot smoke and native/export compatibility remain pending. No engine or dependencies installed during packaging. Prior v1.3 results above are historical, not rerun in full.

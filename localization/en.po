@@ -1,0 +1,89 @@
+# Starter UI translations; native-language review required before release.
+msgid ""
+msgstr ""
+"Project-Id-Version: Sky Limit 2026 1.1\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "APP_TITLE"
+msgstr "SKY’S THE LIMIT — STARTER KIT"
+
+msgid "BOOTSTRAP_SUBTITLE"
+msgstr "Game concept pending. Read START_HERE.md."
+
+msgid "BOOTSTRAP_NOTE"
+msgstr "This is a setup preview, not gameplay."
+
+msgid "SETTINGS_LANGUAGE"
+msgstr "Language"
+
+msgid "SETTINGS_TITLE"
+msgstr "Settings"
+
+msgid "LANGUAGE_SAVED"
+msgstr "Language preference saved."
+
+msgid "LANGUAGE_SAVE_FAILED"
+msgstr "Language changed, but the preference could not be saved."
+
+msgid "MENU_START"
+msgstr "Start game"
+
+msgid "MENU_CONTINUE"
+msgstr "Continue"
+
+msgid "MENU_PAUSE"
+msgstr "Pause"
+
+msgid "MENU_RESUME"
+msgstr "Resume"
+
+msgid "MENU_RESTART"
+msgstr "Restart"
+
+msgid "MENU_BACK"
+msgstr "Back"
+
+msgid "MENU_QUIT"
+msgstr "Quit"
+
+msgid "SETTINGS_MUSIC"
+msgstr "Music"
+
+msgid "SETTINGS_SFX"
+msgstr "Sound effects"
+
+msgid "GAME_SCORE"
+msgstr "Score: %d"
+
+msgid "GAME_TIME"
+msgstr "Time: %s"
+
+msgid "GAME_OVER"
+msgstr "Game over"
+
+msgid "GAME_RESULT"
+msgstr "Results"
+
+msgid "GAME_LOADING"
+msgstr "Loading…"
+
+msgid "GAME_VICTORY"
+msgstr "Victory"
+
+msgid "GAME_DEFEAT"
+msgstr "Defeat"
+
+msgid "GAME_OBJECTIVE"
+msgstr "Objective"
+
+msgid "GAME_INTERACT"
+msgstr "Interact"
+
+msgid "GAME_CONFIRM"
+msgstr "Confirm"
+
+msgid "GAME_CANCEL"
+msgstr "Cancel"

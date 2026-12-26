@@ -1,0 +1,6 @@
+# Hackathon strategy and judging rubric
+Historical research (23 Dec 2026) recommended Category 3 Event Mini Game plus Best AI-Powered Workflow Story. It reported five equally weighted criteria: technological implementation, design, potential impact, quality of idea, presentation. It also reported $6,000 category winner, $2,000 runner-up, $1,000 AI workflow bonus, and deadline 12 Jan 2027 11:00 PST / 13 Jan 02:00 ICT. These are dated research findings, not re-verified current rules. Verify at https://cloud9.devpost.com/rules before planning or submitting. No winning probability is defensible from this information.
+
+Judge-facing evidence: working end-to-end loop; understandable controls; distinctive mechanic/art; offline or reliable event operation; real playtest observations; clean restart; code/test evidence; short clear demo. Use the official source to check eligibility, JetBrains tool requirement, public repo/license, accessible demo, video limit, methodology and bonus deliverables.
+
+Internal review: score each criterion only against observable evidence, list risks and prioritize improvements. Do not report internal scores as official or predictions. The previous winner and competitors in the two recovered reports are historical observations, not a current submission census.

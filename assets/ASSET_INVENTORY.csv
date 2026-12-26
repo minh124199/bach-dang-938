@@ -1,0 +1,8 @@
+asset_id,category,description,concept,status,path,format,dimensions,animation_frames,pivot,source,license,review_notes
+ART-001,reference,approved style sheet,shared,NEEDS_APPROVAL,,,,,,,,user reference not recovered
+ART-002,character,playable hero,selected,PLANNED,,,,,,,,choose protagonist and silhouette
+ART-003,environment,modular background layers,selected,PLANNED,,,,,,,,choose level scale
+ART-004,character,enemy or hazard art,selected,PLANNED,,,,,,,,freeze mechanic first
+ART-005,effects,telegraphs and feedback,selected,PLANNED,,,,,,,,readability required
+ART-006,ui,title controls result screens,shared,PLANNED,,,,,,,,text in engine
+ART-007,audio,action and ambience,selected,PLANNED,,,,,,,,license required

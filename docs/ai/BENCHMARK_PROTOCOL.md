@@ -1,0 +1,4 @@
+# Benchmark protocol
+Run representative tasks (scoring/encounter logic, bug repair, UI, test creation, review) from identical starting commits and acceptance tests. Compare A: one long session; B: decomposed fresh sessions; C: decomposition + routing + wiki. Match scope and available tools; record cache/subscription conditions and human effort. Include all retries and integration time/cost. A few tasks can guide local policy, not establish universal model superiority. Keep quality gates constant.
+
+Primary KPI: cost per accepted task; secondary: time to acceptance, test pass rate, forgotten requirements, human corrections, peak context, compaction count, tokens if reported and integration overhead. Mark unavailable metrics as unknown rather than zero. Adjust one policy at a time and revert if quality drops. No actual benchmarks exist in this archive yet.

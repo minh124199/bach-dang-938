@@ -1,0 +1,17 @@
+# C++ build and IDE setup — v1.3
+Use [toolchain.lock.toml](../toolchain.lock.toml) and [toolchain setup](../toolchain/README.md). SCons is authoritative; CMake is optional. The lock comes from the completed Dec 24 research, not a locally verified installation.
+
+## Portable tests
+`python tools/check_native_core.py` with GNU-compatible C++ compiler; `--sanitize` where available. These tests do not exercise Godot bindings.
+
+## Desktop native smoke path (commands from root)
+1. Install locked tools and matching export templates; record official checksums and full upstream SHAs. Run `python tools/check_toolchain.py --installed --godot /path/to/godot`.
+2. With human approval run `python tools/native_setup.py fetch`. It clones the specified tag only and checks the research-reported SHA prefix; use the full resolved SHA as a Git submodule gitlink in the real repo (after review; do not create a nested untracked Git repo in a worktree blindly). Run `git submodule update --init --recursive` for subsequent checkouts. Keep licenses/notices. Do not fetch a floating branch or silently change dependency version.
+3. Run `python tools/native_setup.py build` (host x86_64 Windows/Linux, arm64 or x86_64 macOS). It builds debug and release using native/SConstruct. On Windows use Developer PowerShell/x64 Native Tools with v143; Linux make GCC 14 the selected compiler; on macOS select correct Xcode. Native integration is not proven until these commands succeed on actual tools. For indexing, from `native/` use `scons api_version=4.7 precision=single target=template_debug compiledb=yes compile_commands.json` after checking `scons -h` for the pinned version.
+4. `python tools/native_setup.py activate` writes a local descriptor only after matching debug and release artifacts exist. Then `godot --headless --path . --editor --import` (or version-supported `--editor --quit` if necessary). Check import logs; run `godot --headless --path . --script res://tests/native_smoke.gd -- --require-native`. Do not accept a silent fallback as a native pass. `python tools/native_setup.py deactivate`, reimport in a clean workspace, run the same test with `--require-fallback`. Record both logs. Build/test desktop release exports in the editor; retain only supported platforms. Never claim native export before real smoke tests.
+5. Use the safe web staging method in [WEB_EXPORT.md](WEB_EXPORT.md). Native WebAssembly is optional and requires exact engine-specific compiler/template compatibility. Do not enable `dlink_enabled`/threads in the safe profile.
+
+## Rider and Air
+Rider 2026.3.2 + bundled Godot/GDScript/Air support is the candidate. Set the pinned editor path; verify LSP connection and DAP breakpoint, C++ indexing via compilation database or optional CLion/CMake wrapper, and native debugger attach. Use separate Godot, core, and SCons run configurations. Agents must not change the lock or download SDKs without approval; assign one owner for shared binding/build contracts. See [AIR_SETUP.md](ai/AIR_SETUP.md).
+
+Sources: [Godot archive](https://godotengine.org/download/archive/4.7.2-stable/), [godot-cpp releases](https://github.com/godotengine/godot-cpp/releases), [official template](https://github.com/godotengine/godot-cpp-template), [GDExtension configuration](https://docs.godotengine.org/en/stable/engine_details/engine_api/gdextension/gdextension_file.html), [Rider Godot support](https://www.jetbrains.com/help/rider/Godot.html). Verify tag-specific docs/flags instead of assuming master applies.

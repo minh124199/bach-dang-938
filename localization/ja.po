@@ -1,0 +1,89 @@
+# Starter UI translations; native-language review required before release.
+msgid ""
+msgstr ""
+"Project-Id-Version: Sky Limit 2026 1.1\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "APP_TITLE"
+msgstr "SKY’S THE LIMIT — スターターキット"
+
+msgid "BOOTSTRAP_SUBTITLE"
+msgstr "ゲームの企画は未確定です。START_HERE.md をご覧ください。"
+
+msgid "BOOTSTRAP_NOTE"
+msgstr "これはセットアップのプレビューであり、ゲーム本編ではありません。"
+
+msgid "SETTINGS_LANGUAGE"
+msgstr "言語"
+
+msgid "SETTINGS_TITLE"
+msgstr "設定"
+
+msgid "LANGUAGE_SAVED"
+msgstr "言語設定を保存しました。"
+
+msgid "LANGUAGE_SAVE_FAILED"
+msgstr "言語は変更されましたが、設定を保存できませんでした。"
+
+msgid "MENU_START"
+msgstr "ゲーム開始"
+
+msgid "MENU_CONTINUE"
+msgstr "続ける"
+
+msgid "MENU_PAUSE"
+msgstr "一時停止"
+
+msgid "MENU_RESUME"
+msgstr "ゲームに戻る"
+
+msgid "MENU_RESTART"
+msgstr "リスタート"
+
+msgid "MENU_BACK"
+msgstr "戻る"
+
+msgid "MENU_QUIT"
+msgstr "終了"
+
+msgid "SETTINGS_MUSIC"
+msgstr "音楽"
+
+msgid "SETTINGS_SFX"
+msgstr "効果音"
+
+msgid "GAME_SCORE"
+msgstr "スコア：%d"
+
+msgid "GAME_TIME"
+msgstr "時間：%s"
+
+msgid "GAME_OVER"
+msgstr "ゲームオーバー"
+
+msgid "GAME_RESULT"
+msgstr "リザルト"
+
+msgid "GAME_LOADING"
+msgstr "読み込み中…"
+
+msgid "GAME_VICTORY"
+msgstr "勝利"
+
+msgid "GAME_DEFEAT"
+msgstr "敗北"
+
+msgid "GAME_OBJECTIVE"
+msgstr "目標"
+
+msgid "GAME_INTERACT"
+msgstr "調べる"
+
+msgid "GAME_CONFIRM"
+msgstr "決定"
+
+msgid "GAME_CANCEL"
+msgstr "キャンセル"

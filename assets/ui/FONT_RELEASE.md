@@ -1,0 +1,4 @@
+# Font release gate — pending
+- Choose legally redistributable fonts for Latin/Vietnamese, Simplified Chinese and Japanese (e.g. appropriate Noto families after license review). Record exact versions, official source URLs, licenses and SHA-256; include license notices in distribution. No font binaries supplied.
+- Use locale-specific primary font and fallback chain so Japanese and Chinese use appropriate glyph shapes. Add font assets and wire to theme before release; desktop prototype can use system fonts only for development.
+- Test all catalog strings and native language selector names in Godot desktop and actual browser export. Verify no tofu, clipping or bad line breaks; confirm Vietnamese diacritics, kana/kanji, Chinese glyphs and all UI states. Capture screenshots and native speaker review.
