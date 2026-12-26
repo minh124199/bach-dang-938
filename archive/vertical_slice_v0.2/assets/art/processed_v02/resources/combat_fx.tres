@@ -1,0 +1,87 @@
+[gd_resource type="SpriteFrames" load_steps=13 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/effects/water_splash/water_splash_001.png" id="1_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/effects/water_splash/water_splash_002.png" id="2_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/effects/water_splash/water_splash_003.png" id="3_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/effects/water_splash/water_splash_004.png" id="4_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/effects/water_splash/water_splash_005.png" id="5_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/effects/water_splash/water_splash_006.png" id="6_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/effects/slash/slash_001.png" id="7_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/effects/slash/slash_002.png" id="8_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/effects/slash/slash_003.png" id="9_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/effects/slash/slash_004.png" id="10_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/effects/impact/impact_001.png" id="11_frame"]
+[ext_resource type="Texture2D" path="res://assets/art/processed_v02/effects/impact/impact_002.png" id="12_frame"]
+
+[resource]
+animations = [
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("1_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("2_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("3_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("4_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("5_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("6_frame")
+}
+],
+"loop": false,
+"name": &"water_splash",
+"speed": 12.0
+},
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("7_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("8_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("9_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("10_frame")
+}
+],
+"loop": false,
+"name": &"slash",
+"speed": 16.0
+},
+{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("11_frame")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("12_frame")
+}
+],
+"loop": false,
+"name": &"impact",
+"speed": 12.0
+}
+]
